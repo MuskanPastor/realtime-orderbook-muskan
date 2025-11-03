@@ -78,7 +78,7 @@ http://localhost:3000
 ## Live Demo
 
 👉 Hosted on **Vercel**:  
-[https://your-vercel-link.vercel.app](https://your-vercel-link.vercel.app)
+[https://your-vercel-link.vercel.app](https://realtime-orderbook.netlify.app/)
 
 _(Replace this link after deployment)_
 
